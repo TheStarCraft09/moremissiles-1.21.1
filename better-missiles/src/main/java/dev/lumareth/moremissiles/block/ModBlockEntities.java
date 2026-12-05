@@ -1,6 +1,6 @@
 package dev.lumareth.moremissiles.block;
 
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.block.entity.RadarControlNodeBlockEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -9,7 +9,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class ModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
-            DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, WariumBetterMissiles.MOD_ID);
+            DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, CreateBetterMissiles.MOD_ID);
 
     public static final DeferredHolder<
             BlockEntityType<?>,

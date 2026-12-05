@@ -1,6 +1,6 @@
 package dev.lumareth.moremissiles.compat.warium.item;
 
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.compat.warium.block.WariumModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.BlockItem;
@@ -10,7 +10,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import org.checkerframework.checker.index.qual.PolyUpperBound;
 
 public class WariumModItems {
-    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(Registries.ITEM, WariumBetterMissiles.MOD_ID);
+    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(Registries.ITEM, CreateBetterMissiles.MOD_ID);
 
     public static final DeferredHolder<Item, Item> HUNTER_MISSILE = ITEMS.register("hunter_missile", () -> new Item(new Item.Properties()));
     public static final DeferredHolder<Item, Item> DARK_WING_HARDPOINT = ITEMS.register("dark_wing_hardpoint", () -> new BlockItem(WariumModBlocks.DARK_WING_HARDPOINT.get(), new Item.Properties()));

@@ -1,7 +1,7 @@
 package dev.lumareth.moremissiles.item;
 
 
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.compat.warium.WariumCompat;
 import dev.lumareth.moremissiles.compat.warium.WariumContent;
 import net.minecraft.core.registries.Registries;
@@ -11,9 +11,9 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredHolder;
 
 public class ModCreativeModeTabs {
-    public static final DeferredRegister<CreativeModeTab> WARIUM_MORE_MISSILES = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, WariumBetterMissiles.MOD_ID);
+    public static final DeferredRegister<CreativeModeTab> WARIUM_MORE_MISSILES = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CreateBetterMissiles.MOD_ID);
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MORE_MISSILES_TAB = WARIUM_MORE_MISSILES.register("more_missiles_creative_tab", () -> CreativeModeTab.builder()
-            .title(Component.translatable("item_groups." + WariumBetterMissiles.MOD_ID + ".more_missiles"))
+            .title(Component.translatable("item_groups." + CreateBetterMissiles.MOD_ID + ".more_missiles"))
             .icon(() -> WariumCompat.isLoaded() ? WariumContent.tabIcon() : ModItems.RADAR_CONTROL_NODE.get().getDefaultInstance())
             .displayItems((params, output) -> {
             if (WariumCompat.isLoaded()) {

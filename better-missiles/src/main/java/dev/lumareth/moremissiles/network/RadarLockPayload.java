@@ -1,6 +1,6 @@
 package dev.lumareth.moremissiles.network;
 
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.codec.ByteBufCodecs;
@@ -15,7 +15,7 @@ import net.neoforged.neoforge.network.handling.IPayloadContext;
  */
 public record RadarLockPayload(BlockPos node, double x, double y, double z) implements CustomPacketPayload {
     public static final Type<RadarLockPayload> TYPE =
-            new Type<>(ResourceLocation.fromNamespaceAndPath(WariumBetterMissiles.MOD_ID, "radar_lock"));
+            new Type<>(ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "radar_lock"));
 
     public static final StreamCodec<ByteBuf, RadarLockPayload> STREAM_CODEC = StreamCodec.composite(
             BlockPos.STREAM_CODEC, RadarLockPayload::node,

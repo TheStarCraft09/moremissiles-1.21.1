@@ -7,7 +7,7 @@ import com.happysg.radar.block.radar.track.TrackCategory;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BehaviourType;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.block.ModBlockEntities;
 import dev.lumareth.moremissiles.menu.RadarControlNodeMenu;
 import dev.lumareth.moremissiles.utils.RcnLinkReceiver;
@@ -322,7 +322,7 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
                 return i;
             }
         }
-        WariumBetterMissiles.LOGGER.debug("RCN at {} lost target {}", worldPosition, lockedTargetId);
+        CreateBetterMissiles.LOGGER.debug("RCN at {} lost target {}", worldPosition, lockedTargetId);
         lockedTargetId = "";
         return -1;
     }
@@ -338,7 +338,7 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
             nextIdx = Math.floorMod(currentIdx + direction, tracks.size());
         }
         lockedTargetId = tracks.get(nextIdx).getId();
-        WariumBetterMissiles.LOGGER.debug("RCN at {} locked target {} ({})", worldPosition, nextIdx, lockedTargetId);
+        CreateBetterMissiles.LOGGER.debug("RCN at {} locked target {} ({})", worldPosition, nextIdx, lockedTargetId);
         return nextIdx;
     }
 
@@ -427,7 +427,7 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
         stopTriggerPulse(data);
         double channel = Math.floorMod((int) data.getDouble("Channel") + direction, MAX_CHANNEL + 1);
         data.putDouble("Channel", channel);
-        WariumBetterMissiles.LOGGER.debug("RCN at {} switched to channel {}", worldPosition, channel);
+        CreateBetterMissiles.LOGGER.debug("RCN at {} switched to channel {}", worldPosition, channel);
         return true;
     }
 
@@ -440,7 +440,7 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
         triggerChannel = data.getDouble("Channel");
         triggerTicks = TRIGGER_PULSE_TICKS;
         data.putDouble("Trigger" + triggerChannel, 1D);
-        WariumBetterMissiles.LOGGER.debug("RCN at {} triggered channel {}", worldPosition, triggerChannel);
+        CreateBetterMissiles.LOGGER.debug("RCN at {} triggered channel {}", worldPosition, triggerChannel);
     }
 
     private boolean tickTriggerPulse(CompoundTag data) {

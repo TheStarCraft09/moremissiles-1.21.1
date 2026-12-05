@@ -1,6 +1,6 @@
 package dev.lumareth.moremissiles.compat.warium;
 
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.compat.warium.block.WariumModBlockEntities;
 import dev.lumareth.moremissiles.compat.warium.block.WariumModBlocks;
 import dev.lumareth.moremissiles.compat.warium.client.WariumModEntityRenderers;
@@ -22,7 +22,7 @@ public final class WariumContent {
     private WariumContent() {}
 
     public static void register(IEventBus modEventBus) {
-        WariumBetterMissiles.LOGGER.info("WariumCE is loaded, registering hardpoints and missiles.");
+        CreateBetterMissiles.LOGGER.info("WariumCE is loaded, registering hardpoints and missiles.");
         modEventBus.addListener(MissileChunkLoading::register);
         WariumModBlocks.BLOCKS.register(modEventBus);
         WariumModItems.ITEMS.register(modEventBus);

@@ -1,6 +1,6 @@
 package dev.lumareth.moremissiles.compat.warium.block;
 
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.compat.warium.block.entity.HardpointBlockEntity;
 import dev.lumareth.moremissiles.compat.warium.block.entity.HunterHardpointBlockEntity;
 import dev.lumareth.moremissiles.compat.warium.block.entity.InternalHardpointBlockEntity;
@@ -13,7 +13,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class WariumModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
-            DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, WariumBetterMissiles.MOD_ID);
+            DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, CreateBetterMissiles.MOD_ID);
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<WingtipHardpointBlockEntity>> WINGTIP_HARDPOINT =
             BLOCK_ENTITIES.register("wingtip_hardpoint",

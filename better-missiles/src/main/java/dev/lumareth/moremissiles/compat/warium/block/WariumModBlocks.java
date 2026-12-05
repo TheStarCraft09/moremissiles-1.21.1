@@ -1,6 +1,6 @@
 package dev.lumareth.moremissiles.compat.warium.block;
 
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.compat.warium.block.block.DarkHardpointBlock;
 import dev.lumareth.moremissiles.compat.warium.block.block.ExternalHunterMissileHardpoint;
 import dev.lumareth.moremissiles.compat.warium.block.block.HardpointBlock;
@@ -14,7 +14,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 
 public class WariumModBlocks {
-    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(Registries.BLOCK, WariumBetterMissiles.MOD_ID);
+    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(Registries.BLOCK, CreateBetterMissiles.MOD_ID);
 
     public static final DeferredHolder<Block, Block> DARK_WING_HARDPOINT = BLOCKS.register("dark_wing_hardpoint", () -> new DarkHardpointBlock(Block.Properties.of().strength(1.0f).noOcclusion()));
     public static final DeferredHolder<Block, Block> WING_HARDPOINT = BLOCKS.register("wing_hardpoint", () -> new HardpointBlock(Block.Properties.of().strength(1.0f).noOcclusion()));

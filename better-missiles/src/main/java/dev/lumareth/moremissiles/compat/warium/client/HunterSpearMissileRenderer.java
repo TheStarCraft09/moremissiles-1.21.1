@@ -2,7 +2,7 @@ package dev.lumareth.moremissiles.compat.warium.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.compat.warium.entity.HunterSpearMissileEntity;
 import dev.lumareth.moremissiles.compat.warium.item.WariumModItems;
 import net.minecraft.client.Minecraft;
@@ -24,9 +24,9 @@ import software.bernie.geckolib.renderer.GeoEntityRenderer;
  * item as a placeholder until then.
  */
 public class HunterSpearMissileRenderer extends EntityRenderer<HunterSpearMissileEntity> {
-    private static final ResourceLocation MODEL_NAME = ResourceLocation.fromNamespaceAndPath(WariumBetterMissiles.MOD_ID, "hunter_spear_missile");
-    private static final ResourceLocation GEO_FILE = ResourceLocation.fromNamespaceAndPath(WariumBetterMissiles.MOD_ID, "geo/entity/hunter_spear_missile.geo.json");
-    private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath(WariumBetterMissiles.MOD_ID, "textures/entity/hunter_spear_missile.png");
+    private static final ResourceLocation MODEL_NAME = ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "hunter_spear_missile");
+    private static final ResourceLocation GEO_FILE = ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "geo/entity/hunter_spear_missile.geo.json");
+    private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "textures/entity/hunter_spear_missile.png");
     // Height of the missile's centre line in the model, in blocks
     private static final float MODEL_AXIS_HEIGHT = 6.0F / 16.0F;
 

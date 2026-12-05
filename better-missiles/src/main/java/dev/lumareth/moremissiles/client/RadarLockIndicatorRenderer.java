@@ -6,7 +6,7 @@ import com.mojang.blaze3d.vertex.BufferUploader;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat;
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.network.RadarLockMarkers;
 import net.minecraft.client.Camera;
 import net.minecraft.client.Minecraft;
@@ -26,10 +26,10 @@ import java.util.List;
  * Draws the radar lock indicator at every target locked by a nearby Radar Control Node. The marker always faces the
  * camera, keeps the same size on screen regardless of distance, and is visible through blocks.
  */
-@EventBusSubscriber(modid = WariumBetterMissiles.MOD_ID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = CreateBetterMissiles.MOD_ID, value = Dist.CLIENT)
 public class RadarLockIndicatorRenderer {
     private static final ResourceLocation TEXTURE =
-            ResourceLocation.fromNamespaceAndPath(WariumBetterMissiles.MOD_ID, "textures/item/radar_lock_indicator.png");
+            ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "textures/item/radar_lock_indicator.png");
     // Half the marker size per block of distance, i.e. its size on screen
     private static final float SCREEN_SCALE = 0.02F;
 

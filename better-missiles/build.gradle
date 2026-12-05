@@ -18,7 +18,7 @@ sourceSets.main.resources {
 apply from: rootProject.file('gradle/repositories.gradle')
 
 base {
-    archivesName = mod_id
+    archivesName = 'create-better-missiles'
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -87,6 +87,11 @@ dependencies {
     implementation files(rootProject.file('libs/create_radar-5.1.1-1.21.1.jar'))
     implementation "maven.modrinth:LNytGWDc:UjX6dr61"
     jarJar(api("dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:[1.6.0,)")) {}
+    // Full Sable (sublevel assembly, forces, constraints) and Create Big Cannons (shells, fuzes, powder) are required
+    // at runtime; compile against them without bundling. Same Sable coordinates as the aerodynamics module.
+    compileOnly("dev.ryanhcode.sable:sable-neoforge-$minecraft_version:$sable_version") { transitive = false }
+    compileOnly("foundry.veil:veil-neoforge-$minecraft_version:$veil_version") { transitive = false }
+    compileOnly "maven.modrinth:create-big-cannons:bOiDu0LS"
     jarJar(api("net.createmod.ponder:ponder-neoforge:$ponder_version+mc$minecraft_version") {
         version {
             strictly "[$ponder_version+mc$minecraft_version,)"
@@ -112,6 +117,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_name               : mod_name,
             mod_license            : mod_license,
             mod_version            : mod_version,
+            sable_version_range    : sable_version_range,
     ]
     inputs.properties replaceProperties
     expand replaceProperties

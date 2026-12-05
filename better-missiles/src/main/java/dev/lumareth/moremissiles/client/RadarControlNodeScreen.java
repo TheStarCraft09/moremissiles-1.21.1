@@ -3,7 +3,7 @@ package dev.lumareth.moremissiles.client;
 import com.simibubi.create.foundation.gui.AllIcons;
 import com.simibubi.create.foundation.gui.menu.AbstractSimiContainerScreen;
 import com.simibubi.create.foundation.gui.widget.IconButton;
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.menu.RadarControlNodeMenu;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.GuiGraphics;
@@ -16,7 +16,7 @@ import java.util.List;
 
 public class RadarControlNodeScreen extends AbstractSimiContainerScreen<RadarControlNodeMenu> {
     private static final ResourceLocation BACKGROUND =
-            ResourceLocation.fromNamespaceAndPath(WariumBetterMissiles.MOD_ID, "textures/gui/radar_control_node.png");
+            ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "textures/gui/radar_control_node.png");
     private static final int BACKGROUND_WIDTH = 177;
     private static final int BUTTON_Y = 121;
     private static final int TEXT_COLOR = 0xFFFFFF;

@@ -7,7 +7,7 @@ import com.simibubi.create.content.redstone.link.RedstoneLinkNetworkHandler.Freq
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BehaviourType;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
-import dev.lumareth.moremissiles.WariumBetterMissiles;
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import net.createmod.catnip.data.Couple;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
@@ -77,7 +77,7 @@ public class RcnLinkReceiver extends BlockEntityBehaviour implements IRedstoneLi
         this.receivedStrength = 0;
         if (inNetwork) {
             getHandler().addToNetwork(level, this);
-            WariumBetterMissiles.LOGGER.debug("RCN link {} at {} moved to network {} + {}", this.name, this.getPos(),
+            CreateBetterMissiles.LOGGER.debug("RCN link {} at {} moved to network {} + {}", this.name, this.getPos(),
                     first.getItem(), last.getItem());
         }
         return true;
@@ -101,7 +101,7 @@ public class RcnLinkReceiver extends BlockEntityBehaviour implements IRedstoneLi
         super.initialize();
         if (!this.getWorld().isClientSide) {
             getHandler().addToNetwork(this.getWorld(), this);
-            WariumBetterMissiles.LOGGER.debug("RCN link {} at {} joined network {} + {}", this.name, this.getPos(),
+            CreateBetterMissiles.LOGGER.debug("RCN link {} at {} joined network {} + {}", this.name, this.getPos(),
                     this.frequencyFirst.getStack().getItem(), this.frequencyLast.getStack().getItem());
         }
     }
@@ -146,7 +146,7 @@ public class RcnLinkReceiver extends BlockEntityBehaviour implements IRedstoneLi
     @Override
     public void setReceivedStrength(int power) {
         if (power != this.receivedStrength) {
-            WariumBetterMissiles.LOGGER.debug("RCN link {} at {} received power {}", this.name, this.getPos(), power);
+            CreateBetterMissiles.LOGGER.debug("RCN link {} at {} received power {}", this.name, this.getPos(), power);
         }
         this.receivedStrength = power;
     }
