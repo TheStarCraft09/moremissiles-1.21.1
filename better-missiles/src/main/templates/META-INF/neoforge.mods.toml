@@ -32,6 +32,10 @@ Addon for Warium that adds more missiles and missile hardpoints to the game.
 [[mixins]]
 config="${mod_id}.mixins.json"
 
+# AeroEngine tweaks; its plugin skips them when AeroEngine is not installed
+[[mixins]]
+config="${mod_id}.aeroengine.mixins.json"
+
 #[[accessTransformers]]
 #file="META-INF/accesstransformer.cfg"
 
@@ -53,7 +57,7 @@ config="${mod_id}.mixins.json"
 
 [[dependencies.${mod_id}]]
     modId="wariumce"
-    type="required"
+    type="optional"
     versionRange="[1.0.3,)"
     ordering="AFTER"
     side="BOTH"
@@ -72,15 +76,22 @@ config="${mod_id}.mixins.json"
     side = "BOTH"
 [[dependencies.${mod_id}]]
     modId = "create_radar"
-    type = "optional"
-    versionRange = "[0.4.9.4,)"
+    type = "required"
+    versionRange = "[5.1.1,)"
     ordering = "NONE"
     side = "BOTH"
 [[dependencies.${mod_id}]]
     modId = "create"
-    type = "optional"
+    type = "required"
     versionRange = "[6.0.10,)"
     ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "aeroengineering"
+    type = "optional"
+    versionRange = "[1.0.2,)"
+    ordering = "AFTER"
     side = "BOTH"
 
 #openGLVersion="[3.2,)"

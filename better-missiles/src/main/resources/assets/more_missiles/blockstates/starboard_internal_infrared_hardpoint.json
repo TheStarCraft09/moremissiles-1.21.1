@@ -1,0 +1,180 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "extended": "false",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_empty_infrared_rocket_hardpoint",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "false",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_empty_infrared_rocket_hardpoint",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "false",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_empty_infrared_rocket_hardpoint",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "false",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_empty_infrared_rocket_hardpoint",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "false",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_infrared_rocket_hardpoint",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "false",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_infrared_rocket_hardpoint",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "false",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_infrared_rocket_hardpoint",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "false",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/internal_infrared_rocket_hardpoint",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "true",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_empty_internal_infrared_rocket_hardpoint",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "true",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_empty_internal_infrared_rocket_hardpoint",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "true",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_empty_internal_infrared_rocket_hardpoint",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "true",
+        "missile_1": "empty"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_empty_internal_infrared_rocket_hardpoint",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "true",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_internal_infrared_rocket_hardpoint",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "true",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_internal_infrared_rocket_hardpoint",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "true",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_internal_infrared_rocket_hardpoint",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "true",
+        "missile_1": "ir"
+      },
+      "apply": {
+        "model": "more_missiles:block/extended_internal_infrared_rocket_hardpoint",
+        "y": 270
+      }
+    }
+  ]
+}

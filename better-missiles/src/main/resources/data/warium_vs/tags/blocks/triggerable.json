@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-      "more_missiles:empty_wingtip_missile_hardpoint"
+    {
+      "id": "more_missiles:empty_wingtip_missile_hardpoint",
+      "required": false
+    }
   ]
 }

@@ -1,6 +1,5 @@
 package dev.lumareth.moremissiles.utils;
 
-import dev.lumareth.moremissiles.entity.HunterSpearMissileEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
@@ -21,6 +20,8 @@ import java.util.WeakHashMap;
  *     exists and the node is locked onto that aircraft. The missile reads its target through the hardpoint from the
  *     node, so a node switching targets redirects the warning too.</li>
  *     <li>Active (Hunter Spear): carries its own target. Inbound while its seeker is homing on that aircraft.</li>
+ *     <li>Locked (Radar Spear from an internal hardpoint): the hardpoint holds its lock on one aircraft until the
+ *     missile is gone, so it is inbound on that aircraft no matter what the node does.</li>
  * </ul>
  */
 public final class MissileWarningRegistry {
@@ -35,17 +36,22 @@ public final class MissileWarningRegistry {
 
     /**
      * @param controlPos the guiding control node, or null for missiles with their own seeker
+     * @param lockedShip the aircraft the missile is locked onto for its whole flight, or null if it can change
      */
-    private record TrackedMissile(UUID missile, @Nullable BlockPos controlPos, long launchedAt) {}
+    private record TrackedMissile(UUID missile, @Nullable BlockPos controlPos, @Nullable UUID lockedShip, long launchedAt) {}
 
     private MissileWarningRegistry() {}
 
     public static void register(ServerLevel level, Entity missile, BlockPos controlPos) {
-        add(level, new TrackedMissile(missile.getUUID(), controlPos.immutable(), level.getGameTime()));
+        add(level, new TrackedMissile(missile.getUUID(), controlPos.immutable(), null, level.getGameTime()));
     }
 
-    public static void registerSelfGuided(ServerLevel level, HunterSpearMissileEntity missile) {
-        add(level, new TrackedMissile(missile.getUUID(), null, level.getGameTime()));
+    public static void registerLocked(ServerLevel level, Entity missile, UUID ship) {
+        add(level, new TrackedMissile(missile.getUUID(), null, ship, level.getGameTime()));
+    }
+
+    public static void registerSelfGuided(ServerLevel level, SelfGuidedMissile missile) {
+        add(level, new TrackedMissile(missile.asEntity().getUUID(), null, null, level.getGameTime()));
     }
 
     private static void add(ServerLevel level, TrackedMissile tracked) {
@@ -64,8 +70,14 @@ public final class MissileWarningRegistry {
         });
         String shipId = ship.toString();
         for (TrackedMissile tracked : missiles) {
+            if (tracked.lockedShip() != null) {
+                if (ship.equals(tracked.lockedShip())) {
+                    return true;
+                }
+                continue;
+            }
             if (tracked.controlPos() == null) {
-                if (level.getEntity(tracked.missile()) instanceof HunterSpearMissileEntity hunter && ship.equals(hunter.getGuidedTarget())) {
+                if (level.getEntity(tracked.missile()) instanceof SelfGuidedMissile seeker && ship.equals(seeker.getGuidedTarget())) {
                     return true;
                 }
                 continue;

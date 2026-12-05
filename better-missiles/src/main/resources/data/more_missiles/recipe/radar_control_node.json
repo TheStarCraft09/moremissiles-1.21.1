@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wariumce"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:aluminum_plate"
+    },
+    "b": {
+      "item": "create:redstone_link"
+    },
+    "c": {
+      "item": "wariumce:tech_component"
+    },
+    "d": {
+      "item": "wariumce:advanced_component"
+    }
+  },
+  "result": {
+    "id": "more_missiles:radar_control_node",
+    "count": 1
+  }
+}

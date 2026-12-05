@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wariumce"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "wariumce:empty_missile_hardpoint"
+    },
+    {
+      "item": "wariumce:aluminum_plate"
+    },
+    {
+      "item": "wariumce:aluminum_plate"
+    }
+  ],
+  "result": {
+    "id": "more_missiles:wing_hardpoint",
+    "count": 1
+  }
+}

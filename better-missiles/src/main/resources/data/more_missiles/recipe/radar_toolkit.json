@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wariumce"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:tech_component"
+    },
+    "b": {
+      "item": "wariumce:aluminum_plate"
+    },
+    "c": {
+      "item": "wariumce:steel_component"
+    }
+  },
+  "result": {
+    "id": "more_missiles:radar_toolkit",
+    "count": 1
+  }
+}

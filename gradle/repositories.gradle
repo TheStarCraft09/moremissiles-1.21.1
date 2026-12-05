@@ -1,0 +1,44 @@
+// Shared repository setup, applied by every mod module.
+repositories {
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+    maven { url = "https://maven.createmod.net" }
+    exclusiveContent {
+        forRepository {
+            maven {
+                url = "https://maven.ryanhcode.dev/releases"
+            }
+        }
+        filter {
+            includeGroup("dev.ryanhcode.sable-companion")
+            includeGroup("dev.ryanhcode.sable")
+        }
+    }
+
+    // Veil (transitive dependency of Sable)
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "BlameJared"
+                url = "https://maven.blamejared.com"
+            }
+        }
+        filter {
+            includeGroup("foundry.veil")
+        }
+    }
+
+    // Local jars (WariumCE, ...) live in <root>/libs
+    flatDir {
+        dir rootProject.file('libs')
+    }
+}

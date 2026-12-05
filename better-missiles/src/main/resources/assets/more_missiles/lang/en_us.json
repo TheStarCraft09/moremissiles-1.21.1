@@ -2,6 +2,8 @@
   "item_groups.more_missiles.more_missiles": "Warium: Better Missiles",
   "item.more_missiles.hunter_missile": "Hunter Spear Missile",
   "block.more_missiles.external_hunter_spear_missile_hardpoint": "Hunter Spear Missile Hardpoint",
+  "block.more_missiles.starboard_internal_infrared_hardpoint": "Starboard Internal Infrared Missile Hardpoint",
+  "block.more_missiles.starboard_internal_medium_missile_hardpoint": "Starboard Internal Medium Missile Hardpoint",
   "block.more_missiles.empty_wingtip_missile_hardpoint": "Wingtip Missile Hardpoint",
   "block.more_missiles.wing_hardpoint": "Aluminum Wing Hardpoint",
   "block.more_missiles.dark_wing_hardpoint": "Dark Aluminum Wing Hardpoint",

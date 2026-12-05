@@ -1,10 +1,36 @@
 {
   "values": [
-    "more_missiles:empty_wingtip_missile_hardpoint",
-    "more_missiles:dark_wing_hardpoint",
-    "more_missiles:wing_hardpoint",
-    "more_missiles:external_hunter_spear_missile_hardpoint",
-    "wariumce:empty_missile_hardpoint",
-    "wariumce:radar_spear_missile_hardpoint"
+    {
+      "id": "more_missiles:empty_wingtip_missile_hardpoint",
+      "required": false
+    },
+    {
+      "id": "more_missiles:dark_wing_hardpoint",
+      "required": false
+    },
+    {
+      "id": "more_missiles:wing_hardpoint",
+      "required": false
+    },
+    {
+      "id": "more_missiles:external_hunter_spear_missile_hardpoint",
+      "required": false
+    },
+    {
+      "id": "more_missiles:starboard_internal_infrared_hardpoint",
+      "required": false
+    },
+    {
+      "id": "more_missiles:starboard_internal_medium_missile_hardpoint",
+      "required": false
+    },
+    {
+      "id": "wariumce:empty_missile_hardpoint",
+      "required": false
+    },
+    {
+      "id": "wariumce:radar_spear_missile_hardpoint",
+      "required": false
+    }
   ]
 }

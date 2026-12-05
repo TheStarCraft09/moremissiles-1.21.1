@@ -5,8 +5,8 @@
 	"texture_size": [128, 128],
 	"textures": {
 		"0": "warium_more_missiles:block/hardpoint",
-		"1": "seekerspear_small",
-		"particle": "seekerspear_small"
+		"1": "more_missiles:block/seeker_spear_missile",
+		"particle": "more_missiles:block/seeker_spear_missile"
 	},
 	"elements": [
 		{

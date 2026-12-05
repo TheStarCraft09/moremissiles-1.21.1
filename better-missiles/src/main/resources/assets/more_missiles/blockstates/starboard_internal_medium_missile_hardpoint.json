@@ -1,0 +1,426 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "extended": "false"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "true"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint_extended"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "false",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_east"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "true",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_east"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "false",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_east"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "true",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_east"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "false",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_west"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "true",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_west"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "false",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_west"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "extended": "true",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_west"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "false"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "true"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint_extended",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "false",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_east",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "true",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_east",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "false",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_east",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "true",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_east",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "false",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_west",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "true",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_west",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "false",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_west",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "extended": "true",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_west",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "false"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "true"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint_extended",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "false",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_east",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "true",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_east",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "false",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_east",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "true",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_east",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "false",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_west",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "true",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_west",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "false",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_west",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "extended": "true",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_west",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "false"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "true"
+      },
+      "apply": {
+        "model": "more_missiles:block/empty_double_internal_missile_hardpoint_extended",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "false",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_east",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "true",
+        "missile_1": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_east",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "false",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_east",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "true",
+        "missile_1": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_east",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "false",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_sarh_west",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "true",
+        "missile_2": "sarh"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_sarh_west",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "false",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_saclocs_west",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "extended": "true",
+        "missile_2": "saclocs"
+      },
+      "apply": {
+        "model": "more_missiles:block/double_internal_missile_hardpoint_extended_saclocs_west",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.lumareth.moremissiles.compat.aeroengine.mixin",
+  "plugin": "dev.lumareth.moremissiles.compat.aeroengine.mixin.AeroEngineMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EngineFanBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wariumce"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "bcb",
+    "ebd"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:radar_component"
+    },
+    "b": {
+      "item": "wariumce:aluminum_plate"
+    },
+    "c": {
+      "item": "wariumce:fire_spear_rocket"
+    },
+    "d": {
+      "item": "wariumce:bent_component"
+    },
+    "e": {
+      "item": "wariumce:advanced_component"
+    }
+  },
+  "result": {
+    "id": "more_missiles:hunter_missile",
+    "count": 1
+  }
+}
