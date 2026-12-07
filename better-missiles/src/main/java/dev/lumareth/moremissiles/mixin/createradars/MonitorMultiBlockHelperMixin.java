@@ -36,14 +36,26 @@ public abstract class MonitorMultiBlockHelperMixin {
         }
     }
 
-    // The neighbour scans (merge on place, size check, re-forming after a removal) don't see vertical monitors
+    // The neighbour scans (merge on place, size check) don't see vertical monitors
     @WrapOperation(
-            method = {"onPlace", "canReformSquare", "lambda$getSize$0"},
+            method = {"onPlace", "lambda$getSize$0"},
             at = @At(value = "INVOKE",
                     target = "Lnet/minecraft/world/level/block/state/BlockState;is(Lnet/minecraft/world/level/block/Block;)Z"),
-            require = 3
+            require = 2
     )
     private static boolean more_missiles$hideVerticalNeighbours(BlockState state, Block block, Operation<Boolean> original) {
+        return original.call(state, block) && !MonitorOrientation.isVertical(state);
+    }
+
+    // Create Radars 5.1+ re-forms the remaining monitors after one is removed; 5.0 (no canReformSquare) just splits
+    // the screen into single monitors, so this one is optional
+    @WrapOperation(
+            method = "canReformSquare",
+            at = @At(value = "INVOKE",
+                    target = "Lnet/minecraft/world/level/block/state/BlockState;is(Lnet/minecraft/world/level/block/Block;)Z"),
+            require = 0
+    )
+    private static boolean more_missiles$hideVerticalFromReform(BlockState state, Block block, Operation<Boolean> original) {
         return original.call(state, block) && !MonitorOrientation.isVertical(state);
     }
 }

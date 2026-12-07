@@ -77,7 +77,8 @@ config="${mod_id}.aeroengine.mixins.json"
 [[dependencies.${mod_id}]]
     modId = "create_radar"
     type = "required"
-    versionRange = "[5.1.1,)"
+    # Lowest version checked against (compile and mixin targets): 5.0-EA-3.1.3. Sorts below 5.0.3 and 5.1.x.
+    versionRange = "[5.0-EA-3.1.3,)"
     # AFTER: our create_radar:monitor blockstate (vertical monitors) must override Create Radars' own
     ordering = "AFTER"
     side = "BOTH"
