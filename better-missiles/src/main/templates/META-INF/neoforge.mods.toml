@@ -78,7 +78,8 @@ config="${mod_id}.aeroengine.mixins.json"
     modId = "create_radar"
     type = "required"
     versionRange = "[5.1.1,)"
-    ordering = "NONE"
+    # AFTER: our create_radar:monitor blockstate (vertical monitors) must override Create Radars' own
+    ordering = "AFTER"
     side = "BOTH"
 [[dependencies.${mod_id}]]
     modId = "create"

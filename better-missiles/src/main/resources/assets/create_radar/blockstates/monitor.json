@@ -1,0 +1,534 @@
+{
+  "variants": {
+    "facing=east,shape=center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_center",
+      "y": 90
+    },
+    "facing=east,shape=center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=lower_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_center",
+      "y": 90
+    },
+    "facing=east,shape=lower_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=lower_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=lower_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_left",
+      "y": 90
+    },
+    "facing=east,shape=lower_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=lower_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=lower_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_right",
+      "y": 90
+    },
+    "facing=east,shape=lower_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=lower_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=middle_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_left",
+      "y": 90
+    },
+    "facing=east,shape=middle_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=middle_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=middle_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_right",
+      "y": 90
+    },
+    "facing=east,shape=middle_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=middle_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=single,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "y": 90
+    },
+    "facing=east,shape=single,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=single,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=upper_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_center",
+      "y": 90
+    },
+    "facing=east,shape=upper_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=upper_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=upper_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_left",
+      "y": 90
+    },
+    "facing=east,shape=upper_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=upper_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shape=upper_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_right",
+      "y": 90
+    },
+    "facing=east,shape=upper_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 90
+    },
+    "facing=east,shape=upper_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,shape=center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_center"
+    },
+    "facing=north,shape=center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=lower_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_center"
+    },
+    "facing=north,shape=lower_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=lower_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=lower_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_left"
+    },
+    "facing=north,shape=lower_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=lower_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=lower_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_right"
+    },
+    "facing=north,shape=lower_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=lower_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=middle_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_left"
+    },
+    "facing=north,shape=middle_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=middle_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=middle_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_right"
+    },
+    "facing=north,shape=middle_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=middle_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=single,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_single"
+    },
+    "facing=north,shape=single,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=single,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=upper_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_center"
+    },
+    "facing=north,shape=upper_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=upper_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=upper_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_left"
+    },
+    "facing=north,shape=upper_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=upper_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=north,shape=upper_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_right"
+    },
+    "facing=north,shape=upper_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270
+    },
+    "facing=north,shape=upper_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90
+    },
+    "facing=south,shape=center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_center",
+      "y": 180
+    },
+    "facing=south,shape=center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=lower_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_center",
+      "y": 180
+    },
+    "facing=south,shape=lower_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=lower_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=lower_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_left",
+      "y": 180
+    },
+    "facing=south,shape=lower_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=lower_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=lower_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_right",
+      "y": 180
+    },
+    "facing=south,shape=lower_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=lower_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=middle_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_left",
+      "y": 180
+    },
+    "facing=south,shape=middle_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=middle_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=middle_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_right",
+      "y": 180
+    },
+    "facing=south,shape=middle_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=middle_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=single,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "y": 180
+    },
+    "facing=south,shape=single,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=single,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=upper_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_center",
+      "y": 180
+    },
+    "facing=south,shape=upper_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=upper_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=upper_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_left",
+      "y": 180
+    },
+    "facing=south,shape=upper_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=upper_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shape=upper_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_right",
+      "y": 180
+    },
+    "facing=south,shape=upper_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 180
+    },
+    "facing=south,shape=upper_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,shape=center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_center",
+      "y": 270
+    },
+    "facing=west,shape=center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=lower_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_center",
+      "y": 270
+    },
+    "facing=west,shape=lower_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=lower_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=lower_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_left",
+      "y": 270
+    },
+    "facing=west,shape=lower_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=lower_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=lower_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_lower_right",
+      "y": 270
+    },
+    "facing=west,shape=lower_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=lower_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=middle_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_left",
+      "y": 270
+    },
+    "facing=west,shape=middle_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=middle_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=middle_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_middle_right",
+      "y": 270
+    },
+    "facing=west,shape=middle_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=middle_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=single,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "y": 270
+    },
+    "facing=west,shape=single,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=single,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=upper_center,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_center",
+      "y": 270
+    },
+    "facing=west,shape=upper_center,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=upper_center,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=upper_left,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_left",
+      "y": 270
+    },
+    "facing=west,shape=upper_left,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=upper_left,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shape=upper_right,vertical=none": {
+      "model": "create_radar:block/monitor/monitor_upper_right",
+      "y": 270
+    },
+    "facing=west,shape=upper_right,vertical=up": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 270,
+      "y": 270
+    },
+    "facing=west,shape=upper_right,vertical=down": {
+      "model": "create_radar:block/monitor/monitor_single",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

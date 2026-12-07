@@ -5,7 +5,13 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "createradars.RadarWarningReceiverBlockEntityMixin",
-    "createradars.StationaryRadarBlockEntityMixin"
+    "createradars.StationaryRadarBlockEntityMixin",
+    "createradars.AradMonitorGeometryMixin",
+    "createradars.MonitorBlockMixin",
+    "createradars.MonitorMultiBlockHelperMixin"
+  ],
+  "client": [
+    "createradars.MonitorRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
