@@ -1,6 +1,7 @@
 package dev.lumareth.moremissiles.block.entity;
 
 import com.happysg.radar.block.arad.aradnetworks.RadarContactRegistry;
+import com.happysg.radar.block.arad.rwr.RwrTargetReference;
 import com.happysg.radar.block.radar.behavior.IRadar;
 import com.happysg.radar.block.radar.track.RadarTrack;
 import com.happysg.radar.block.radar.track.TrackCategory;
@@ -61,8 +62,8 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
     private static final int TRIGGER_PULSE_TICKS = 2;
     private static final double NO_TARGET = -1D;
     private static final double FEEDBACK_RANGE = 32D;
-    private static final int RWR_LOCK_TTL = 20;
-    private static final int RWR_REFRESH_TICKS = 10;
+    // Same as Create Radars' own targeting: refreshed every tick, so a dropped lock fades within half a second
+    private static final int RWR_LOCK_TTL = 10;
 
     public static final BehaviourType<RcnLinkReceiver> CHANNEL_UP = new BehaviourType<>();
     public static final BehaviourType<RcnLinkReceiver> CHANNEL_DOWN = new BehaviourType<>();
@@ -85,6 +86,9 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
     private String lockedTargetId = "";
     @Nullable
     private UUID rwrLockedShip = null;
+    // Emitter id of the radar holding the exact lock on rwrLockedShip, or null if there is none
+    @Nullable
+    private UUID rwrExactLockEmitter = null;
     private int triggerTicks = 0;
     private double triggerChannel = 0D;
 
@@ -378,21 +382,40 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
     }
 
     /**
-     * Reports the lock to Create Radars, so a Radar Warning Receiver on the locked aircraft sounds its lock warning.
-     * Create Radars never decays these locks by itself, so a dropped lock has to be removed explicitly.
+     * Reports the lock to Create Radars the way its own targeting (the network filterer) does, so a Radar Warning
+     * Receiver on the locked aircraft sounds its lock warning:
+     * <ul>
+     *     <li>a lock on the aircraft ({@code markLocked}), and</li>
+     *     <li>an exact lock from the linked radar on it ({@code markExactLocked}). The RWR shows that radar as locked,
+     *     and it is the only kind of lock that gets past the RWR's friendly filter (a radar whose network
+     *     identification matches the target's transponder code is otherwise ignored entirely).</li>
+     * </ul>
+     * Both expire after {@link #RWR_LOCK_TTL} ticks unless refreshed, and are cleared right away when the lock drops,
+     * moves to another aircraft or the node is linked to another radar.
      */
     private void updateRwrLock(@Nullable RadarTrack track) {
         if (!(level instanceof ServerLevel serverLevel)) {
             return;
         }
         UUID ship = track == null ? null : parseShipId(track.getId());
+        IRadar radar = ship == null ? null : getRadar(getPersistentData());
+        UUID emitter = radar == null ? null : radar.getRwrEmitterId();
+
+        if (rwrLockedShip != null && rwrExactLockEmitter != null
+                && (!rwrLockedShip.equals(ship) || !rwrExactLockEmitter.equals(emitter))) {
+            RadarContactRegistry.clearExactLocked(serverLevel, rwrExactLockEmitter, RwrTargetReference.sableShip(rwrLockedShip));
+        }
         if (rwrLockedShip != null && !rwrLockedShip.equals(ship)) {
             RadarContactRegistry.unLock(serverLevel, rwrLockedShip);
         }
-        // Refresh periodically in case Create Radars starts decaying locks
-        if (ship != null && (!ship.equals(rwrLockedShip) || serverLevel.getGameTime() % RWR_REFRESH_TICKS == 0)) {
+        if (ship != null) {
             RadarContactRegistry.markLocked(serverLevel, ship, RWR_LOCK_TTL);
+            if (emitter != null) {
+                RadarContactRegistry.markExactLocked(serverLevel, emitter, RwrTargetReference.sableShip(ship), RWR_LOCK_TTL);
+            }
         }
+        rwrExactLockEmitter = ship == null ? null : emitter;
+
         if (ship == null) {
             getPersistentData().remove(MissileWarningRegistry.LOCKED_SHIP_KEY);
         } else if (!ship.equals(rwrLockedShip)) {
