@@ -3,6 +3,8 @@ package dev.lumareth.moremissiles;
 import dev.lumareth.moremissiles.block.ModBlockEntities;
 import dev.lumareth.moremissiles.block.ModBlocks;
 import dev.lumareth.moremissiles.client.ModMenuScreens;
+import dev.lumareth.moremissiles.compat.aeroengine.AeroEngineCompat;
+import dev.lumareth.moremissiles.compat.aeroengine.PilotHelmetRadarContacts;
 import dev.lumareth.moremissiles.compat.warium.WariumCompat;
 import dev.lumareth.moremissiles.compat.warium.WariumContent;
 import dev.lumareth.moremissiles.item.ModCreativeModeTabs;
@@ -20,6 +22,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.loading.FMLEnvironment;
+import net.neoforged.neoforge.common.NeoForge;
 
 
 @Mod(CreateBetterMissiles.MOD_ID)
@@ -43,6 +46,10 @@ public class CreateBetterMissiles {
         // Hardpoints and missiles are built on WariumCE; WariumContent must not be touched without it
         if (WariumCompat.isLoaded()) {
             WariumContent.register(modEventBus);
+        }
+        // Radar Control Node contacts on the AeroEngine pilot helmet HUD
+        if (AeroEngineCompat.isLoaded()) {
+            NeoForge.EVENT_BUS.addListener(PilotHelmetRadarContacts::onPlayerTick);
         }
 
         modContainer.registerConfig(ModConfig.Type.SERVER, ModServerConfig.SPEC);

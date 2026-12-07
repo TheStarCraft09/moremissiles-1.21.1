@@ -4,6 +4,7 @@ import com.happysg.radar.block.arad.aradnetworks.RadarContactRegistry;
 import com.happysg.radar.block.radar.behavior.IRadar;
 import com.happysg.radar.block.radar.track.RadarTrack;
 import com.happysg.radar.block.radar.track.TrackCategory;
+import com.simibubi.create.api.equipment.goggles.IHaveGoggleInformation;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
 import com.simibubi.create.foundation.blockEntity.behaviour.BehaviourType;
 import com.simibubi.create.foundation.blockEntity.behaviour.BlockEntityBehaviour;
@@ -12,6 +13,7 @@ import dev.lumareth.moremissiles.block.ModBlockEntities;
 import dev.lumareth.moremissiles.menu.RadarControlNodeMenu;
 import dev.lumareth.moremissiles.utils.RcnLinkReceiver;
 import dev.lumareth.moremissiles.network.RadarLockPayload;
+import dev.lumareth.moremissiles.network.RcnContactsPayload;
 import dev.lumareth.moremissiles.utils.MissileWarningRegistry;
 import dev.ryanhcode.sable.companion.SableCompanion;
 import net.minecraft.core.BlockPos;
@@ -39,8 +41,11 @@ import java.util.UUID;
 /**
  * Bridges a Create Radar to WariumCE-style hardpoints. All values in the persistent data use WariumCE's
  * format: doubles, with keys built from doubles ("TargetX2.0", "Trigger1.0").
+ * <p>
+ * Implements {@link IHaveGoggleInformation} (without adding goggle lines) so the AeroEngine pilot helmet can bind it
+ * and show its contacts on the HUD.
  */
-public class RadarControlNodeBlockEntity extends SmartBlockEntity implements MenuProvider {
+public class RadarControlNodeBlockEntity extends SmartBlockEntity implements MenuProvider, IHaveGoggleInformation {
     public static final int MAX_CHANNEL = 15;
     /**
      * Default frequency pairs per link, in row order: next target, previous target, fire, channel up, channel down.
@@ -394,6 +399,22 @@ public class RadarControlNodeBlockEntity extends SmartBlockEntity implements Men
             getPersistentData().putString(MissileWarningRegistry.LOCKED_SHIP_KEY, ship.toString());
         }
         rwrLockedShip = ship;
+    }
+
+    /**
+     * Server side: the aircraft the linked radar currently tracks, for display on a HUD.
+     */
+    public List<RcnContactsPayload.Contact> getHudContacts() {
+        List<RcnContactsPayload.Contact> contacts = new ArrayList<>();
+        for (RadarTrack track : getRadarTracks(this.getPersistentData())) {
+            UUID ship = parseShipId(track.getId());
+            if (ship != null) {
+                Vec3 position = track.getPosition();
+                contacts.add(new RcnContactsPayload.Contact(ship, position.x, position.y, position.z,
+                        track.getId().equals(lockedTargetId)));
+            }
+        }
+        return contacts;
     }
 
     @Nullable

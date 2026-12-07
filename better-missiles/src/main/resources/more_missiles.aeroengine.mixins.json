@@ -7,6 +7,9 @@
   "mixins": [
     "EngineFanBlockEntityMixin"
   ],
+  "client": [
+    "EngineMonitorHelmetHudMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
