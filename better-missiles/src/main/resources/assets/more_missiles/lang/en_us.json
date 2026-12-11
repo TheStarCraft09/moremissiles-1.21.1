@@ -35,5 +35,20 @@
   "gui.more_missiles.rcn.second_frequency": "Second frequency",
   "gui.more_missiles.rcn.reset": "Reset to default frequencies",
   "gui.more_missiles.rcn.done": "Done",
-  "message.more_missiles.rcn.status.inputs":"RCN: Link power - Channel+ %s, Channel- %s, Fire %s, Target+ %s, Target- %s"
+  "message.more_missiles.rcn.status.inputs": "RCN: Link power - Channel+ %s, Channel- %s, Fire %s, Target+ %s, Target- %s",
+  "block.more_missiles.sarh_seeker": "SARH Seeker",
+  "block.more_missiles.missile_warhead": "Missile Warhead",
+  "block.more_missiles.missile_guidance_fins": "Missile Guidance Fins",
+  "block.more_missiles.missile_guidance_computer": "Missile Guidance Computer",
+  "block.more_missiles.missile_motor": "Missile Motor",
+  "message.more_missiles.invalid_part.motor": "No Missile Motor behind the Guidance Computer, or it faces another way",
+  "message.more_missiles.invalid_part.warhead": "No Missile Warhead in front of the Guidance Computer (or the fins), or it faces another way",
+  "message.more_missiles.invalid_part.seeker": "No Seeker in front of the Warhead, or it faces another way",
+  "message.more_missiles.assembly.failed": "Assembly failed: no blocks could be assembled",
+  "message.more_missiles.assembly.success": "Missile assembled (%s blocks)",
+  "message.more_missiles.warhead.loaded": "Warhead loaded: %s",
+  "message.more_missiles.seeker.fuze_set": "Fuze mode: %s",
+  "message.more_missiles.fuze_mode.impact": "Impact",
+  "message.more_missiles.fuze_mode.inertia": "Inertia",
+  "message.more_missiles.fuze_mode.proximity": "Proximity"
 }

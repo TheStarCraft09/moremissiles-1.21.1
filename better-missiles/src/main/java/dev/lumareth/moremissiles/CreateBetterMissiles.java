@@ -3,6 +3,7 @@ package dev.lumareth.moremissiles;
 import dev.lumareth.moremissiles.block.ModBlockEntities;
 import dev.lumareth.moremissiles.block.ModBlocks;
 import dev.lumareth.moremissiles.client.ModMenuScreens;
+import dev.lumareth.moremissiles.compat.cbc.CbcDetonateHandle;
 import dev.lumareth.moremissiles.compat.aeroengine.AeroEngineCompat;
 import dev.lumareth.moremissiles.compat.aeroengine.PilotHelmetRadarContacts;
 import dev.lumareth.moremissiles.compat.warium.WariumCompat;
@@ -21,6 +22,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 
@@ -33,6 +35,8 @@ public class CreateBetterMissiles {
 
     public CreateBetterMissiles(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(ModNetworking::register);
+        // Resolve CBC's protected detonate(Position) once, so a missing method shows up at startup
+        modEventBus.addListener((FMLCommonSetupEvent event) -> event.enqueueWork(CbcDetonateHandle::resolve));
 
         ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);

@@ -21,6 +21,11 @@ public class ModCreativeModeTabs {
             }
             output.accept(ModItems.RADAR_TOOLKIT.get());
             output.accept(ModItems.RADAR_CONTROL_NODE.get());
+            output.accept(ModItems.SARH_SEEKER.get());
+            output.accept(ModItems.MISSILE_WARHEAD.get());
+            output.accept(ModItems.MISSILE_GUIDANCE_FINS.get());
+            output.accept(ModItems.MISSILE_GUIDANCE_COMPUTER.get());
+            output.accept(ModItems.MISSILE_MOTOR.get());
             })
             .build()
     );

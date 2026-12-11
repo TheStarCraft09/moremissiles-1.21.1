@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "more_missiles:block/missile_guidance-fins"
+    },
+    "facing=east": {
+      "model": "more_missiles:block/missile_guidance-fins",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "more_missiles:block/missile_guidance-fins",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "more_missiles:block/missile_guidance-fins",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "more_missiles:block/sarh_seeker"
+    },
+    "facing=east": {
+      "model": "more_missiles:block/sarh_seeker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "more_missiles:block/sarh_seeker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "more_missiles:block/sarh_seeker",
+      "y": 270
+    }
+  }
+}

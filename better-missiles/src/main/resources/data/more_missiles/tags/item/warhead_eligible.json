@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:tnt",
+
+    { "id": "#createbigcannons:big_cannon_projectiles", "required": false },
+    { "id": "#createbigcannons:autocannon_rounds", "required": false },
+
+    { "id": "createbigcannons:he_shell", "required": false },
+    { "id": "createbigcannons:shrapnel_shell", "required": false },
+    { "id": "createbigcannons:ap_shell", "required": false },
+    { "id": "createbigcannons:fluid_shell", "required": false },
+    { "id": "createbigcannons:smoke_shell", "required": false },
+    { "id": "createbigcannons:bag_of_grapeshot", "required": false },
+    { "id": "createbigcannons:drop_mortar_shell", "required": false },
+    { "id": "createbigcannons:mortar_stone", "required": false },
+    { "id": "createbigcannons:ap_shot", "required": false },
+    { "id": "createbigcannons:traffic_cone", "required": false }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"render_type": "minecraft:cutout",
+	"textures": {
+		"0": "more_missiles:block/sarh-seeker",
+		"particle": "more_missiles:block/sarh-seeker"
+	},
+	"elements": [
+		{
+			"from": [
+				6.5,
+				1,
+				6
+			],
+			"to": [
+				9.5,
+				4,
+				7
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						1,
+						3,
+						4,
+						6
+					],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [
+						1,
+						3,
+						2,
+						6
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						1,
+						3,
+						4,
+						6
+					],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [
+						3,
+						3,
+						4,
+						6
+					],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [
+						3,
+						1,
+						4,
+						4
+					],
+					"texture": "#0",
+					"rotation": 270
+				},
+				"down": {
+					"uv": [
+						3,
+						1,
+						4,
+						4
+					],
+					"texture": "#0",
+					"rotation": 90
+				}
+			}
+		},
+		{
+			"from": [
+				5.5,
+				0,
+				11
+			],
+			"to": [
+				10.5,
+				5,
+				16
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						1,
+						5,
+						6
+					],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [
+						0,
+						1,
+						5,
+						6
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						0,
+						1,
+						5,
+						6
+					],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [
+						0,
+						1,
+						5,
+						6
+					],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [
+						0,
+						0,
+						5,
+						5
+					],
+					"texture": "#0",
+					"rotation": 270
+				},
+				"down": {
+					"uv": [
+						0,
+						0,
+						5,
+						5
+					],
+					"texture": "#0",
+					"rotation": 90
+				}
+			}
+		},
+		{
+			"from": [
+				6,
+				0.5,
+				7
+			],
+			"to": [
+				10,
+				4.5,
+				11
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						1,
+						2,
+						5,
+						6
+					],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [
+						1,
+						2,
+						5,
+						6
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						0,
+						2,
+						4,
+						6
+					],
+					"texture": "#0"
+				},
+				"east": {
+					"uv": [
+						0,
+						2,
+						4,
+						6
+					],
+					"texture": "#0"
+				},
+				"up": {
+					"uv": [
+						0,
+						0,
+						4,
+						4
+					],
+					"texture": "#0",
+					"rotation": 270
+				},
+				"down": {
+					"uv": [
+						0,
+						1,
+						4,
+						5
+					],
+					"texture": "#0",
+					"rotation": 90
+				}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [
+				6,
+				1,
+				0
+			],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				0,
+				1,
+				2
+			]
+		}
+	]
+}
