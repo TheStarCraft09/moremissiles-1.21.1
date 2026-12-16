@@ -27,6 +27,7 @@
     {
       "id": "more_missiles:radar_control_node",
       "required": false
-    }
+    },
+    "more_missiles:dark_missile_hardpoint"
   ]
 }

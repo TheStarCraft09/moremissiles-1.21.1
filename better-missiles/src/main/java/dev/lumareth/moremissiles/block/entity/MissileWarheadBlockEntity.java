@@ -1,6 +1,8 @@
 package dev.lumareth.moremissiles.block.entity;
 
+import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.block.ModBlockEntities;
+import dev.lumareth.moremissiles.utils.DetonationQueue;
 import dev.lumareth.moremissiles.compat.cbc.WarheadDetonator;
 import dev.ryanhcode.sable.companion.SableCompanion;
 import net.minecraft.core.BlockPos;
@@ -53,8 +55,28 @@ public class MissileWarheadBlockEntity extends CopycatBlockEntity {
         return serverLevel.getPlayerByUUID(owner);
     }
 
-    public boolean detonate() {
+    /**
+     * The only way other code should detonate a warhead. The explosion runs at the end of the server tick, because
+     * destroying a sublevel while Sable loops over all sublevels crashes the server.
+     */
+    public void requestDetonation() {
+        if (level == null || level.isClientSide()) return;
+        DetonationQueue.enqueue(() -> {
+            if (!isRemoved()) detonate();
+        });
+    }
+
+    private static int loggedDetonations;
+
+    private boolean detonate() {
         if (!(level instanceof ServerLevel serverLevel ) || payload.isEmpty()) return false;
+        if (loggedDetonations++ < 10) {
+            // Temporary debugging: shows which code path the detonation runs from.
+            StackTraceElement[] stack = new Throwable().getStackTrace();
+            StringBuilder trace = new StringBuilder();
+            for (int i = 1; i < Math.min(stack.length, 14); i++) trace.append("\n    at ").append(stack[i]);
+            CreateBetterMissiles.LOGGER.info("[warhead] detonating at {}{}", worldPosition, trace);
+        }
         detonated = true;
         boolean ok;
         if (payload.is(Items.TNT)) {

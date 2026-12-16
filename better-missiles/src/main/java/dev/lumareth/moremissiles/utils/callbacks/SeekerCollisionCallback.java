@@ -31,7 +31,7 @@ public final class SeekerCollisionCallback implements BlockSubLevelCollisionCall
             SubLevelPhysicsSystem system = SubLevelPhysicsSystem.getCurrentlySteppingSystem();
             ServerLevel serverLevel = system.getLevel();
             if (serverLevel.getBlockEntity(hitBlockPos) instanceof MissileSeekerBlockEntity seeker) {
-                seeker.triggerImpactDetonation();
+                seeker.markImpact();
             }
         } catch (Throwable t) {
             // Never let an exception escape into Sable's native physics step.

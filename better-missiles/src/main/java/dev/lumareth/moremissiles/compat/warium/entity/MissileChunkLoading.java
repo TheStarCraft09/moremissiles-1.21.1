@@ -13,7 +13,7 @@ import java.util.List;
 public class MissileChunkLoading {
     // Tickets left over from missiles in flight when the world was saved are dropped on load
     public static final TicketController TICKETS = new TicketController(
-            ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "missile"),
+            ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "Missile"),
             (level, helper) -> List.copyOf(helper.getEntityTickets().keySet()).forEach(helper::removeAllTickets)
     );
 

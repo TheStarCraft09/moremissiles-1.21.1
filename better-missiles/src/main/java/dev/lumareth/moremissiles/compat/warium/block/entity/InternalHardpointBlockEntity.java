@@ -2,7 +2,7 @@ package dev.lumareth.moremissiles.compat.warium.block.entity;
 
 import dev.lumareth.moremissiles.compat.warium.block.WariumModBlockEntities;
 import dev.lumareth.moremissiles.compat.warium.block.block.InternalHardpointBlock;
-import dev.lumareth.moremissiles.compat.warium.block.records.ControllerTargetData;
+import dev.lumareth.moremissiles.utils.ControllerTargetData;
 import dev.lumareth.moremissiles.compat.warium.block.states.HardpointType;
 import dev.lumareth.moremissiles.compat.warium.block.states.Missiletype;
 import dev.lumareth.moremissiles.utils.MissileWarningRegistry;
@@ -35,7 +35,7 @@ import static dev.lumareth.moremissiles.compat.warium.block.block.InternalHardpo
  * unless the node is locked onto that same aircraft again.
  */
 public class InternalHardpointBlockEntity extends HardpointBlockEntity {
-    // Longer than a Radar Spear's 130 tick flight; a lock older than this is dropped even if the missile survives
+    // Longer than a Radar Spear's 130 tick flight; a lock older than this is dropped even if the Missile survives
     private static final long MAX_LOCK_TICKS = 400;
     // How far the locked aircraft is searched for around its last published position, each tick
     private static final double LOCK_SEARCH_RADIUS = 64.0D;
@@ -159,7 +159,7 @@ public class InternalHardpointBlockEntity extends HardpointBlockEntity {
             return super.resolveTargetData(controlBlockEntity, selectedTarget);
         }
         if (lockedShip == null) {
-            // No aircraft to follow by itself: keep reading the track the missile was fired at
+            // No aircraft to follow by itself: keep reading the track the Missile was fired at
             return super.resolveTargetData(controlBlockEntity, lockedTarget);
         }
         ControllerTargetData tracked = HardpointProcedures.findSubLevelTarget(level, lockedShip, getTargetPos(), LOCK_SEARCH_RADIUS);
@@ -185,7 +185,7 @@ public class InternalHardpointBlockEntity extends HardpointBlockEntity {
      * Fires the first loaded slot that may fire. Called once per trigger press, so a double bay needs two presses
      * to empty. A Radar Spear is held back while the bay is locked onto a different target than the node's.
      *
-     * @return the fired missile if it is radar guided, otherwise null
+     * @return the fired Missile if it is radar guided, otherwise null
      */
     @Nullable
     @Override

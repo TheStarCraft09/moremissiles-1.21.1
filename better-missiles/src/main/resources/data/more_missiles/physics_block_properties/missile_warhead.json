@@ -1,0 +1,6 @@
+{
+  "selector": "more_missiles:missile_warhead",
+  "properties": {
+    "sable:mass": 2.0
+  }
+}

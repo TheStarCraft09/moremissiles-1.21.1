@@ -22,5 +22,6 @@ public class ModItems {
     public static final DeferredHolder<Item, Item> MISSILE_GUIDANCE_FINS = ITEMS.register("missile_guidance_fins", () -> new BlockItem(ModBlocks.MISSILE_GUIDANCE_FINS.get(), new Item.Properties()));
     public static final DeferredHolder<Item, Item> MISSILE_GUIDANCE_COMPUTER = ITEMS.register("missile_guidance_computer", () -> new BlockItem(ModBlocks.MISSILE_GUIDANCE_COMPUTER.get(), new Item.Properties()));
     public static final DeferredHolder<Item, Item> MISSILE_MOTOR = ITEMS.register("missile_motor", () -> new BlockItem(ModBlocks.MISSILE_MOTOR.get(), new Item.Properties()));
+    public static final DeferredHolder<Item, Item> DARK_MISSILE_HARDPOINT = ITEMS.register("dark_missile_hardpoint", () -> new BlockItem(ModBlocks.DARK_MISSILE_HARDPOINT.get(), new Item.Properties()));
     public static final DeferredHolder<Item, Item> RADAR_CONTROL_NODE = ITEMS.register("radar_control_node", () -> new BlockItem(ModBlocks.RADAR_CONTROL_NODE.get(), new Item.Properties()));
 }

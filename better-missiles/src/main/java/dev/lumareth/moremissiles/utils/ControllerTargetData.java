@@ -1,4 +1,4 @@
-package dev.lumareth.moremissiles.compat.warium.block.records;
+package dev.lumareth.moremissiles.utils;
 
 import net.minecraft.world.phys.Vec3;
 

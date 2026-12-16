@@ -63,7 +63,7 @@ public class MissileWarhead extends MissilePartBlock implements EntityBlock, Cop
     /**
      * Temporary test trigger: a redstone signal next to the warhead detonates it.
      *
-     * @deprecated Test only. Remove once the seeker's fuze logic calls {@link MissileWarheadBlockEntity#detonate()}.
+     * @deprecated Test only. Remove once the seeker's fuze logic calls {@link MissileWarheadBlockEntity#requestDetonation()}.
      */
     @Deprecated(forRemoval = true)
     @Override
@@ -71,7 +71,7 @@ public class MissileWarhead extends MissilePartBlock implements EntityBlock, Cop
                                    BlockPos fromPos, boolean isMoving) {
         if (level.isClientSide()) return;
         if (level.hasNeighborSignal(pos) && level.getBlockEntity(pos) instanceof MissileWarheadBlockEntity be) {
-            be.detonate();
+            be.requestDetonation();
         }
     }
 

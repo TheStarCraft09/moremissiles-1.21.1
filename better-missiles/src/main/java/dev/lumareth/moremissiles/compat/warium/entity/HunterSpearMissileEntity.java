@@ -41,7 +41,7 @@ import java.util.Set;
 import java.util.UUID;
 
 /**
- * Active radar homing missile. The target is handed over once at launch; after that the missile tracks it with its
+ * Active radar homing Missile. The target is handed over once at launch; after that the Missile tracks it with its
  * own seeker and never contacts the launcher again. Without a hand-off it picks the nearest aircraft in its field of
  * view (maddog). Once the target is lost it stays dumb and flies straight until its fuel runs out.
  */
@@ -84,7 +84,7 @@ public class HunterSpearMissileEntity extends AbstractArrow implements GeoEntity
     private int age = 0;
     private int ticksAtMaxSpeed = 0;
     private boolean exploded = false;
-    // Not saved: a missile loaded from disk registers itself again
+    // Not saved: a Missile loaded from disk registers itself again
     private boolean registeredForWarnings = false;
 
     public HunterSpearMissileEntity(EntityType<? extends HunterSpearMissileEntity> type, Level level) {
@@ -95,7 +95,7 @@ public class HunterSpearMissileEntity extends AbstractArrow implements GeoEntity
     }
 
     /**
-     * @param carrierVelocity velocity of the aircraft the missile is launched from, per tick
+     * @param carrierVelocity velocity of the aircraft the Missile is launched from, per tick
      * @param launcherShip    the launching aircraft, never targeted by the seeker
      * @param target          the aircraft locked at launch, or null to search for one (maddog)
      * @param targetPos       last known position of {@code target}
@@ -116,7 +116,7 @@ public class HunterSpearMissileEntity extends AbstractArrow implements GeoEntity
     }
 
     /**
-     * @return the aircraft this missile is currently homing on, or null if it isn't guided
+     * @return the aircraft this Missile is currently homing on, or null if it isn't guided
      */
     @Nullable
     public UUID getGuidedTarget() {
@@ -267,7 +267,7 @@ public class HunterSpearMissileEntity extends AbstractArrow implements GeoEntity
     }
 
     /**
-     * Leads the target: aims where it will be when the missile arrives at its current speed.
+     * Leads the target: aims where it will be when the Missile arrives at its current speed.
      */
     private Vec3 interceptDirection(Vec3 targetPos, Vec3 targetVelocity) {
         double speed = Math.max(getDeltaMovement().length(), 1.0);
@@ -329,7 +329,7 @@ public class HunterSpearMissileEntity extends AbstractArrow implements GeoEntity
             return;
         }
         exploded = true;
-        // WariumCE's missile warhead (shrapnel, effects, explosions), plus a slightly larger blast of our own.
+        // WariumCE's Missile warhead (shrapnel, effects, explosions), plus a slightly larger blast of our own.
         // Overlapping explosions don't stack damage on an entity, so the stronger one decides
         TankFireProjectileHitsBlockProcedure.execute(level(), getX(), getY(), getZ(), this);
         level().explode(this, getX(), getY(), getZ(), EXTRA_BLOCK_BLAST_POWER, Level.ExplosionInteraction.TNT);

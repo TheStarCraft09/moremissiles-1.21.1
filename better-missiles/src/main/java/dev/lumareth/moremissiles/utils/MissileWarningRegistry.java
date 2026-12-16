@@ -16,12 +16,12 @@ import java.util.WeakHashMap;
 /**
  * Guided missiles in flight, used to warn the targeted aircraft. Two kinds:
  * <ul>
- *     <li>Semi-active (Radar Spear): tied to the control node guiding it. Inbound on an aircraft while the missile
- *     exists and the node is locked onto that aircraft. The missile reads its target through the hardpoint from the
+ *     <li>Semi-active (Radar Spear): tied to the control node guiding it. Inbound on an aircraft while the Missile
+ *     exists and the node is locked onto that aircraft. The Missile reads its target through the hardpoint from the
  *     node, so a node switching targets redirects the warning too.</li>
  *     <li>Active (Hunter Spear): carries its own target. Inbound while its seeker is homing on that aircraft.</li>
  *     <li>Locked (Radar Spear from an internal hardpoint): the hardpoint holds its lock on one aircraft until the
- *     missile is gone, so it is inbound on that aircraft no matter what the node does.</li>
+ *     Missile is gone, so it is inbound on that aircraft no matter what the node does.</li>
  * </ul>
  */
 public final class MissileWarningRegistry {
@@ -29,14 +29,14 @@ public final class MissileWarningRegistry {
      * Key in a control node's persistent data holding the UUID of the locked Sable sub-level
      */
     public static final String LOCKED_SHIP_KEY = "LockedShip";
-    // Longer than any missile's lifetime; anything older is forgotten even if the entity somehow survives
+    // Longer than any Missile's lifetime; anything older is forgotten even if the entity somehow survives
     private static final long MAX_FLIGHT_TICKS = 400;
 
     private static final Map<Level, List<TrackedMissile>> MISSILES = new WeakHashMap<>();
 
     /**
      * @param controlPos the guiding control node, or null for missiles with their own seeker
-     * @param lockedShip the aircraft the missile is locked onto for its whole flight, or null if it can change
+     * @param lockedShip the aircraft the Missile is locked onto for its whole flight, or null if it can change
      */
     private record TrackedMissile(UUID missile, @Nullable BlockPos controlPos, @Nullable UUID lockedShip, long launchedAt) {}
 

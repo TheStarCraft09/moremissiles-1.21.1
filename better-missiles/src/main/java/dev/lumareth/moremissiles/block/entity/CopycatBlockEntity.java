@@ -17,7 +17,7 @@ import net.neoforged.neoforge.client.model.data.ModelProperty;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-/** Stores the block whose texture a copycat missile part shows, and hands it to the renderer as model data. */
+/** Stores the block whose texture a copycat Missile part shows, and hands it to the renderer as model data. */
 public abstract class CopycatBlockEntity extends BlockEntity {
     /** Model data key the copycat renderer reads the copied block from. */
     public static final ModelProperty<BlockState> MIMICKED_BLOCK = new ModelProperty<>();

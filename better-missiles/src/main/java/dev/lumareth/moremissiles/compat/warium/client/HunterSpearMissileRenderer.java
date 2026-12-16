@@ -20,14 +20,14 @@ import software.bernie.geckolib.renderer.GeoEntityRenderer;
 
 /**
  * Renders the Hunter Spear pointing along its flight path. Uses the GeckoLib model
- * {@code geo/entity/hunter_spear_missile.geo.json} (nose towards north / -Z) once it exists, and the Hunter missile
+ * {@code geo/entity/hunter_spear_missile.geo.json} (nose towards north / -Z) once it exists, and the Hunter Missile
  * item as a placeholder until then.
  */
 public class HunterSpearMissileRenderer extends EntityRenderer<HunterSpearMissileEntity> {
     private static final ResourceLocation MODEL_NAME = ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "hunter_spear_missile");
     private static final ResourceLocation GEO_FILE = ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "geo/entity/hunter_spear_missile.geo.json");
     private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath(CreateBetterMissiles.MOD_ID, "textures/entity/hunter_spear_missile.png");
-    // Height of the missile's centre line in the model, in blocks
+    // Height of the Missile's centre line in the model, in blocks
     private static final float MODEL_AXIS_HEIGHT = 6.0F / 16.0F;
 
     private final GeoModelRenderer geoRenderer;

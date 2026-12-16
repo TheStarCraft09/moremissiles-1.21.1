@@ -19,7 +19,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Middle of the missile. Shift-right-click with an empty hand checks the chain
+ * Middle of the Missile. Shift-right-click with an empty hand checks the chain
  * (seeker, warhead, [fins], this, motor) and assembles it into a Sable sublevel.
  */
 public class MissileGuidanceComputer extends MissilePartBlock {

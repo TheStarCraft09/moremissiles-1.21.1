@@ -25,7 +25,7 @@ import java.util.Map;
 import java.util.Set;
 
 /**
- * Wraps a copycat missile part's blockstate model. When the block entity holds a copied block, every quad using a frame
+ * Wraps a copycat Missile part's blockstate model. When the block entity holds a copied block, every quad using a frame
  * texture gets the copied block's sprite (and tint) for the same face; all other quads are left alone.
  */
 public class CopycatBakedModel extends BakedModelWrapper<BakedModel> {

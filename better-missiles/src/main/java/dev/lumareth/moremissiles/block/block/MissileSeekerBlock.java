@@ -25,7 +25,7 @@ import rbasamoyai.createbigcannons.munitions.fuzes.InertiaFuzeItem;
 import rbasamoyai.createbigcannons.munitions.fuzes.ProximityFuzeItem;
 
 /**
- * Nose of the missile. Finds the target and holds the CBC fuze (stored in {@link MissileSeekerBlockEntity}).
+ * Nose of the Missile. Finds the target and holds the CBC fuze (stored in {@link MissileSeekerBlockEntity}).
  * One subclass per seeker type (IR, SARH, ARH, ARM, beam-riding).
  */
 public abstract class MissileSeekerBlock extends MissilePartBlock implements EntityBlock, BlockWithSubLevelCollisionCallback {
@@ -59,6 +59,21 @@ public abstract class MissileSeekerBlock extends MissilePartBlock implements Ent
     @Override
     public BlockSubLevelCollisionCallback sable$getCallback() {
         return SeekerCollisionCallback.INSTANCE;
+    }
+
+    /** Shift-right-click with an empty hand arms or disarms the Missile. */
+    @Override
+    protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
+        if (!player.isShiftKeyDown() || !player.getMainHandItem().isEmpty()) {
+            return super.useWithoutItem(state, level, pos, player, hit);
+        }
+        if (!level.isClientSide && level.getBlockEntity(pos) instanceof MissileSeekerBlockEntity seeker) {
+            boolean armed = !seeker.isArmed();
+            seeker.setArmed(armed);
+            player.displayClientMessage(Component.translatable(
+                    armed ? "message.more_missiles.seeker.armed" : "message.more_missiles.seeker.disarmed"), true);
+        }
+        return InteractionResult.sidedSuccess(level.isClientSide);
     }
 
     // TODO: how this seeker type finds and tracks its target.

@@ -1,7 +1,7 @@
 package dev.lumareth.moremissiles.compat.warium.block.entity;
 
 import dev.lumareth.moremissiles.compat.warium.block.WariumModBlockEntities;
-import dev.lumareth.moremissiles.compat.warium.block.records.ControllerTargetData;
+import dev.lumareth.moremissiles.utils.ControllerTargetData;
 import dev.lumareth.moremissiles.compat.warium.block.states.HardpointType;
 import dev.lumareth.moremissiles.compat.warium.block.states.Missiletype;
 import dev.lumareth.moremissiles.compat.warium.block.states.ModBlockStates;
@@ -104,13 +104,13 @@ public class WingtipHardpointBlockEntity extends BlockEntity {
         data.putDouble("MZ", TargetVelocity.z);
         setChanged();
 
-        // One missile per trigger press: the control node holds the trigger for several ticks
+        // One Missile per trigger press: the control node holds the trigger for several ticks
         boolean risingEdge = Trigger && !wasControlTriggered;
         wasControlTriggered = Trigger;
         if (risingEdge) {
             if (this.getBlockState().getValue(MISSILE_TYPE) != Missiletype.EMPTY) {
                 Entity radarGuidedMissile = fireMissile();
-                // Lets a Radar Warning Receiver on the target know a missile is inbound
+                // Lets a Radar Warning Receiver on the target know a Missile is inbound
                 if (radarGuidedMissile != null && level instanceof ServerLevel serverLevel) {
                     MissileWarningRegistry.register(serverLevel, radarGuidedMissile, ControlPos);
                 }
@@ -122,7 +122,7 @@ public class WingtipHardpointBlockEntity extends BlockEntity {
     }
 
     /**
-     * @return the fired missile if it is radar guided, otherwise null
+     * @return the fired Missile if it is radar guided, otherwise null
      */
     @Nullable
     public Entity fireMissile() {

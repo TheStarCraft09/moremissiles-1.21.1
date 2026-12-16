@@ -24,7 +24,7 @@ public class HunterHardpointBlockEntity extends HardpointBlockEntity{
     }
 
     /**
-     * Hands the control node's current lock to the missile, which guides itself from then on.
+     * Hands the control node's current lock to the Missile, which guides itself from then on.
      *
      * @return always null: the Hunter registers itself for Radar Warning Receivers
      */

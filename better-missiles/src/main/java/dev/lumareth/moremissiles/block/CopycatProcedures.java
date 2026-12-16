@@ -22,7 +22,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 
 /**
- * Texture copying for {@link CopycatPart} missile parts: right-click with a full block to copy it (uses one item),
+ * Texture copying for {@link CopycatPart} Missile parts: right-click with a full block to copy it (uses one item),
  * right-click with the same block again to re-orient it, right-click with a Create wrench to clear it (item given back).
  * Placing a part with a block in the offhand copies that block too.
  */

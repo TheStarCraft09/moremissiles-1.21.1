@@ -1,0 +1,6 @@
+{
+  "selector": "more_missiles:missile_guidance_computer",
+  "properties": {
+    "sable:mass": 6.0
+  }
+}

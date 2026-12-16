@@ -26,9 +26,9 @@ import java.util.EnumMap;
 import java.util.Map;
 
 /**
- * Base for every block a missile is built from (seeker, warhead, fins, guidance computer, motor).
+ * Base for every block a Missile is built from (seeker, warhead, fins, guidance computer, motor).
  * <p>
- * {@link #FACING} is the direction the missile's nose points. All models are built pointing north,
+ * {@link #FACING} is the direction the Missile's nose points. All models are built pointing north,
  * so shapes are written for north and rotated with {@link #rotateShapes}.
  */
 public abstract class MissilePartBlock extends HorizontalDirectionalBlock {
@@ -101,7 +101,7 @@ public abstract class MissilePartBlock extends HorizontalDirectionalBlock {
         super.onRemove(state, level, pos, newState, isMoving);
     }
 
-    /** True if {@code state} is a missile part of the given class and points the given way. */
+    /** True if {@code state} is a Missile part of the given class and points the given way. */
     public static boolean isPart(BlockState state, Class<? extends MissilePartBlock> type, Direction facing) {
         return type.isInstance(state.getBlock()) && state.getValue(FACING) == facing;
     }

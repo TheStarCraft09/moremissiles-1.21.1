@@ -6,8 +6,8 @@ import org.jetbrains.annotations.Nullable;
 import java.util.UUID;
 
 /**
- * A missile with its own seeker. Lets {@link MissileWarningRegistry} ask what it is homing on without referencing the
- * missile class itself, which is WariumCE-only.
+ * A Missile with its own seeker. Lets {@link MissileWarningRegistry} ask what it is homing on without referencing the
+ * Missile class itself, which is WariumCE-only.
  */
 public interface SelfGuidedMissile {
     /**

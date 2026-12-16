@@ -21,15 +21,15 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import java.util.UUID;
 
 /**
- * Warns on the RWR while a guided missile is inbound on its aircraft.
+ * Warns on the RWR while a guided Missile is inbound on its aircraft.
  * <p>
- * Create Radars (5.x) has its own "engaged" warning (looping sound + pulsing redstone), so an inbound missile marks
+ * Create Radars (5.x) has its own "engaged" warning (looping sound + pulsing redstone), so an inbound Missile marks
  * the aircraft as engaged. That warning only runs while a hostile radar is in range though, so an active-radar
- * missile homing without any radar contact falls back to playing the engaged sound ourselves.
+ * Missile homing without any radar contact falls back to playing the engaged sound ourselves.
  */
 @Mixin(value = RadarWarningReceiverBlockEntity.class, remap = false)
 public abstract class RadarWarningReceiverBlockEntityMixin {
-    // Refreshed every tick while inbound, so the engaged mark drops shortly after the missile is gone
+    // Refreshed every tick while inbound, so the engaged mark drops shortly after the Missile is gone
     @Unique
     private static final int more_missiles$ENGAGED_MARK_TICKS = 5;
     // Length of Create Radars' engaged sound (~1.33 s), so repeats don't overlap

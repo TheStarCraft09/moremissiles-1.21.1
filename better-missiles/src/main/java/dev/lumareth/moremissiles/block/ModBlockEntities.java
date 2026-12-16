@@ -2,6 +2,7 @@ package dev.lumareth.moremissiles.block;
 
 import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.block.entity.MissileFinsBlockEntity;
+import dev.lumareth.moremissiles.block.entity.MissileHardpointBlockEntity;
 import dev.lumareth.moremissiles.block.entity.MissileMotorBlockEntity;
 import dev.lumareth.moremissiles.block.entity.MissileSeekerBlockEntity;
 import dev.lumareth.moremissiles.block.entity.MissileWarheadBlockEntity;
@@ -52,5 +53,13 @@ public class ModBlockEntities {
                     () -> BlockEntityType.Builder.of(
                             MissileSeekerBlockEntity::new,
                             ModBlocks.SARH_SEEKER.get()
+                    ).build(null));
+
+    /** Shared by every hardpoint shape: add each new hardpoint block to this list. */
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<MissileHardpointBlockEntity>> MISSILE_HARDPOINT =
+            BLOCK_ENTITIES.register("missile_hardpoint",
+                    () -> BlockEntityType.Builder.of(
+                            MissileHardpointBlockEntity::new,
+                            ModBlocks.DARK_MISSILE_HARDPOINT.get()
                     ).build(null));
 }

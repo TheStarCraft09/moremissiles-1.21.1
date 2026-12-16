@@ -26,6 +26,7 @@ public class ModCreativeModeTabs {
             output.accept(ModItems.MISSILE_GUIDANCE_FINS.get());
             output.accept(ModItems.MISSILE_GUIDANCE_COMPUTER.get());
             output.accept(ModItems.MISSILE_MOTOR.get());
+            output.accept(ModItems.DARK_MISSILE_HARDPOINT.get());
             })
             .build()
     );

@@ -3,6 +3,7 @@ package dev.lumareth.moremissiles.block;
 import dev.lumareth.moremissiles.CreateBetterMissiles;
 import dev.lumareth.moremissiles.block.block.MissileGuidanceComputer;
 import dev.lumareth.moremissiles.block.block.MissileGuidanceFins;
+import dev.lumareth.moremissiles.block.block.MissileHardpointBlock;
 import dev.lumareth.moremissiles.block.block.MissileMotorBlock;
 import dev.lumareth.moremissiles.block.block.MissileWarhead;
 import dev.lumareth.moremissiles.block.block.SarhSeekerBlock;
@@ -25,5 +26,8 @@ public class ModBlocks {
     public static final DeferredHolder<Block, Block> MISSILE_GUIDANCE_FINS = BLOCKS.register("missile_guidance_fins", () -> new MissileGuidanceFins(missilePart()));
     public static final DeferredHolder<Block, Block> MISSILE_GUIDANCE_COMPUTER = BLOCKS.register("missile_guidance_computer", () -> new MissileGuidanceComputer(missilePart()));
     public static final DeferredHolder<Block, Block> MISSILE_MOTOR = BLOCKS.register("missile_motor", () -> new MissileMotorBlock(missilePart()));
+    // Hardpoints
+    public static final DeferredHolder<Block, Block> DARK_MISSILE_HARDPOINT = BLOCKS.register("dark_missile_hardpoint", () -> new MissileHardpointBlock(Block.Properties.of().strength(1.0f).noOcclusion()));
+
     public static final DeferredHolder<Block, Block> RADAR_CONTROL_NODE = BLOCKS.register("radar_control_node", () -> new RadarControlNodeBlock(Block.Properties.of().strength(1.0f).noOcclusion()));
 }

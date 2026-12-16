@@ -1,7 +1,7 @@
 package dev.lumareth.moremissiles.compat.warium.utils.procedures;
 
 import com.wariumce.init.CrustyChunksModItems;
-import dev.lumareth.moremissiles.compat.warium.block.records.ControllerTargetData;
+import dev.lumareth.moremissiles.utils.ControllerTargetData;
 import dev.lumareth.moremissiles.compat.warium.block.states.HardpointType;
 import dev.lumareth.moremissiles.compat.warium.block.states.Missiletype;
 import com.wariumce.entity.RadarSpearMissileProjectileEntity;
@@ -124,11 +124,11 @@ public class HardpointProcedures {
 
     /**
      * Launches a Hunter Spear. If the hardpoint sits on an aircraft, the launch position and direction are converted
-     * to world space and the missile inherits the aircraft's velocity.
+     * to world space and the Missile inherits the aircraft's velocity.
      *
-     * @param target    the aircraft locked by the control node, or null to let the missile search for one
+     * @param target    the aircraft locked by the control node, or null to let the Missile search for one
      * @param targetPos last known position of {@code target}
-     * @return the spawned missile, or null on the client
+     * @return the spawned Missile, or null on the client
      */
     @Nullable
     public static Entity fireHunterSpear(Level level, BlockPos hardpointPos, HardpointType hardpointType, Vec3 launchDirection,
@@ -136,7 +136,7 @@ public class HardpointProcedures {
         if (!(level instanceof ServerLevel serverLevel)) {
             return null;
         }
-        // Start one block ahead: inside its own hardpoint's hitbox the missile would count as hitting it right away
+        // Start one block ahead: inside its own hardpoint's hitbox the Missile would count as hitting it right away
         Vec3 spawnPos = new Vec3(hardpointPos.getX() + 0.5D, hardpointPos.getY() + returnLaunchOffset(hardpointType), hardpointPos.getZ() + 0.5D)
                 .add(launchDirection.normalize().scale(HUNTER_LAUNCH_CLEARANCE));
         Vec3 direction = launchDirection;
@@ -265,7 +265,7 @@ public class HardpointProcedures {
     }
 
     /**
-     * @return the spawned missile, or null on the client
+     * @return the spawned Missile, or null on the client
      */
     @Nullable
     public static Entity fireRadarSpear(Level level, BlockPos hardpointPos, HardpointType type, Vec3 facing){
